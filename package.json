@@ -1,0 +1,23 @@
+{
+  "name": "stac-healpix-stats-viewer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "STAC API aggregation visualization with HEALPix on map",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@hscmap/healpix": "^1.4.12",
+    "leaflet": "^1.9.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-leaflet": "^5.0.0",
+    "react-range": "^1.10.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4"
+  }
+}

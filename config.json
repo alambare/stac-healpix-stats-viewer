@@ -1,0 +1,35 @@
+{
+  "stacApi": {
+    "baseUrl": "http://localhost:8082"
+  },
+  "map": {
+    "initialCenter": [20, 0],
+    "initialZoom": 2,
+    "tileLayer": {
+      "light": {
+        "url": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors"
+      },
+      "dark": {
+        "url": "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+        "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>"
+      }
+    }
+  },
+  "cache": {
+    "maxSize": 100000,
+    "prunePercentage": 0.1
+  },
+  "performance": {
+    "fetchDebounceMs": 100,
+    "movementThresholdPercent": 5,
+    "viewportBufferPercent": 20
+  },
+  "visualization": {
+    "cellOpacity": 0.5,
+    "sceneMinZoom": 8
+  },
+  "search": {
+    "itemLimit": 200
+  }
+}
